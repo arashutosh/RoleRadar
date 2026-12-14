@@ -1,0 +1,1213 @@
+Adobe:
+  careers_url: https://careers.adobe.com
+  resolved_url: https://careers.adobe.com/us/en
+  platform: unsupported
+  seen:
+  - phenom
+Agoda:
+  careers_url: https://careersatagoda.com
+  resolved_url: https://careersatagoda.com/
+  platform: greenhouse
+  board: agoda
+  open_jobs: 304
+  found_by: guess
+Airbnb:
+  careers_url: https://careers.airbnb.com
+  resolved_url: https://careers.airbnb.com/
+  platform: greenhouse
+  board: airbnb
+  open_jobs: 184
+  found_by: guess
+Amazon:
+  careers_url: https://www.amazon.jobs/en/locations/india
+  platform: amazon
+  categories:
+  - software-development
+  manual: true
+Apple:
+  careers_url: https://jobs.apple.com/en-in/search
+  resolved_url: https://jobs.apple.com/en-in/search?location=india-INDC
+  platform: unsupported
+Atlassian:
+  careers_url: https://www.atlassian.com/company/careers
+  platform: atlassian
+  manual: true
+Cohesity:
+  careers_url: https://www.cohesity.com/company/careers/
+  platform: unsupported
+Confluent:
+  careers_url: https://careers.confluent.io
+  resolved_url: https://www.ibm.com/careers/search?q=confluent
+  platform: unsupported
+Databricks:
+  careers_url: https://www.databricks.com/company/careers
+  platform: greenhouse
+  board: databricks
+  open_jobs: 799
+  found_by: guess
+Expedia Group:
+  careers_url: https://careers.expediagroup.com
+  resolved_url: https://careers.expediagroup.com/
+  platform: workday
+  host: expedia.wd108.myworkdayjobs.com
+  tenant: expedia
+  site: search
+  open_jobs: 16
+  found_by: page
+Fivetran:
+  careers_url: https://www.fivetran.com/careers
+  platform: greenhouse
+  board: fivetran
+  open_jobs: 176
+  found_by: guess
+GitHub:
+  careers_url: https://www.github.careers
+  resolved_url: https://www.github.careers/careers-home
+  platform: unsupported
+  seen:
+  - icims
+Glean:
+  careers_url: https://www.glean.com/careers
+  platform: unsupported
+Google:
+  careers_url: https://www.google.com/about/careers/applications/
+  platform: google
+  queries:
+  - software engineer
+  - backend
+  manual: true
+Grab:
+  careers_url: https://grab.careers
+  resolved_url: https://www.grab.careers/en/
+  platform: unsupported
+Harness:
+  careers_url: https://www.harness.io/company/careers
+  platform: unsupported
+Intuit:
+  careers_url: https://jobs.intuit.com
+  resolved_url: https://jobs.intuit.com/
+  platform: unsupported
+LinkedIn:
+  careers_url: https://careers.linkedin.com
+  platform: unsupported
+  manual: true
+  note: name guess matched a different company
+Microsoft:
+  careers_url: https://careers.microsoft.com
+  resolved_url: https://careers.microsoft.com/v2/global/en/home.html
+  platform: unsupported
+MongoDB:
+  careers_url: https://www.mongodb.com/company/careers
+  platform: greenhouse
+  board: mongodb
+  open_jobs: 451
+  found_by: guess
+Nutanix:
+  careers_url: https://www.nutanix.com/company/careers
+  resolved_url: https://careers.nutanix.com/en/
+  platform: unsupported
+Nvidia:
+  careers_url: https://www.nvidia.com/en-us/about-nvidia/careers/
+  platform: unsupported
+  seen:
+  - eightfold
+Okta:
+  careers_url: https://www.okta.com/company/careers/
+  platform: greenhouse
+  board: okta
+  open_jobs: 339
+  found_by: guess
+Palo Alto Networks:
+  careers_url: https://jobs.paloaltonetworks.com
+  resolved_url: https://jobs.paloaltonetworks.com/en
+  platform: unsupported
+Rippling:
+  careers_url: https://www.rippling.com/careers
+  resolved_url: https://www.rippling.com/en-IN/careers
+  platform: unsupported
+Rubrik:
+  careers_url: https://www.rubrik.com/company/careers
+  platform: greenhouse
+  board: rubrik
+  open_jobs: 226
+  found_by: guess
+Salesforce:
+  careers_url: https://careers.salesforce.com
+  platform: workday
+  host: salesforce.wd12.myworkdayjobs.com
+  tenant: salesforce
+  site: External_Career_Site
+  search: India
+  manual: true
+ServiceNow:
+  careers_url: https://careers.servicenow.com
+  resolved_url: https://careers.servicenow.com/
+  platform: unsupported
+Snowflake:
+  careers_url: https://careers.snowflake.com
+  resolved_url: https://careers.snowflake.com/us/en
+  platform: ashby
+  board: snowflake
+  open_jobs: 405
+  found_by: guess
+Stripe:
+  careers_url: https://stripe.com/jobs
+  resolved_url: https://stripe.com/in/careers
+  platform: greenhouse
+  board: stripe
+  open_jobs: 730
+  found_by: guess
+ThoughtSpot:
+  careers_url: https://www.thoughtspot.com/careers
+  platform: unsupported
+Twilio:
+  careers_url: https://www.twilio.com/en-us/company/jobs
+  resolved_url: https://jobs.twilio.com/careers
+  platform: greenhouse
+  board: twilio
+  open_jobs: 110
+  found_by: guess
+Uber:
+  careers_url: https://www.uber.com/in/en/careers/
+  platform: unsupported
+Visa:
+  careers_url: https://corporate.visa.com/en/jobs/
+  platform: unsupported
+  seen:
+  - 'fetch-error: RetryError'
+Walmart Global Tech:
+  careers_url: https://careers.walmart.com
+  resolved_url: https://careers.walmart.com/us/en/home
+  platform: unsupported
+Workday:
+  careers_url: https://www.workday.com/en-us/company/careers/overview.html
+  platform: workday
+  host: workday.wd5.myworkdayjobs.com
+  tenant: workday
+  site: Workday
+  search: India
+  manual: true
+Airwallex:
+  careers_url: https://www.airwallex.com/careers
+  resolved_url: https://careers.airwallex.com
+  platform: ashby
+  board: airwallex
+  open_jobs: 528
+  found_by: guess
+Arcesium:
+  careers_url: https://www.arcesium.com/careers
+  platform: unsupported
+Atlan:
+  careers_url: https://atlan.com/careers/
+  platform: ashby
+  board: atlan
+  open_jobs: 10
+  found_by: guess
+Bloomberg:
+  careers_url: https://www.bloomberg.com/company/careers/
+  platform: unsupported
+BrowserStack:
+  careers_url: https://www.browserstack.com/careers
+  platform: unsupported
+CRED:
+  careers_url: https://careers.cred.club
+  resolved_url: https://careers.cred.club/
+  platform: lever
+  board: cred
+  open_jobs: 8
+  found_by: guess
+D. E. Shaw India:
+  careers_url: https://www.deshawindia.com/careers
+  platform: unsupported
+Goldman Sachs:
+  careers_url: https://www.goldmansachs.com/careers
+  platform: unsupported
+Graviton Research:
+  careers_url: https://www.gravitontrading.com/careers.html
+  platform: unsupported
+Groww:
+  careers_url: https://groww.in/careers
+  platform: greenhouse
+  board: groww
+  open_jobs: 10
+  found_by: page
+Hasura:
+  careers_url: https://hasura.io/careers
+  resolved_url: https://promptql.io/careers
+  platform: unsupported
+Innovaccer:
+  careers_url: https://innovaccer.com/careers
+  platform: unsupported
+Juspay:
+  careers_url: https://juspay.io/careers
+  platform: unsupported
+Media.net:
+  careers_url: https://careers.media.net
+  resolved_url: https://careers.media.net/
+  platform: unsupported
+Navi:
+  careers_url: https://navi.com/careers
+  platform: unsupported
+  manual: true
+  note: name guess matched a different company
+PayPal:
+  careers_url: https://careers.pypl.com
+  resolved_url: https://careers.pypl.com/home/default.aspx
+  platform: unsupported
+  seen:
+  - eightfold
+PhonePe:
+  careers_url: https://www.phonepe.com/careers/
+  platform: unsupported
+Postman:
+  careers_url: https://www.postman.com/company/careers/
+  platform: workday
+  host: postman.wd108.myworkdayjobs.com
+  tenant: postman
+  site: careers
+  open_jobs: 18
+  found_by: page
+Quadeye:
+  careers_url: https://www.quadeye.com/careers
+  resolved_url: https://www.quadeye.com/jobs
+  platform: unsupported
+Razorpay:
+  careers_url: https://razorpay.com/jobs/
+  resolved_url: https://razorpay.com/careers/
+  platform: greenhouse
+  board: razorpaysoftwareprivatelimited
+  open_jobs: 22
+  found_by: page
+Sarvam AI:
+  careers_url: https://www.sarvam.ai/careers
+  platform: ashby
+  board: sarvam
+  open_jobs: 46
+  found_by: page
+Tekion:
+  careers_url: https://tekion.com/careers
+  platform: ashby
+  board: tekion
+  open_jobs: 79
+  found_by: guess
+Tower Research Capital:
+  careers_url: https://www.tower-research.com/open-positions
+  resolved_url: https://tower-research.com/open-positions/
+  platform: greenhouse
+  board: towerresearchcapital
+  open_jobs: 89
+  found_by: page
+Zeta:
+  careers_url: https://www.zeta.tech/in/careers
+  platform: lever
+  board: zeta
+  open_jobs: 33
+  found_by: guess
+Dream Sports (Dream11):
+  careers_url: https://www.dreamsports.group/careers
+  resolved_url: https://www.dreamsports.group/lifeatdreamsports
+  platform: unsupported
+Eternal (Zomato / Blinkit):
+  careers_url: https://www.zomato.com/careers
+  platform: unsupported
+  manual: true
+  note: name guess matched a different company
+Flipkart:
+  careers_url: https://www.flipkartcareers.com
+  resolved_url: https://www.flipkartcareers.com/
+  platform: unsupported
+Meesho:
+  careers_url: https://www.meesho.io/careers
+  platform: lever
+  board: meesho
+  open_jobs: 63
+  found_by: guess
+Myntra:
+  careers_url: https://careers.myntra.com
+  resolved_url: https://careers.myntra.com/
+  platform: unsupported
+Swiggy:
+  careers_url: https://careers.swiggy.com
+  resolved_url: https://careers.swiggy.in:443/
+  platform: unsupported
+Zepto:
+  careers_url: https://www.zeptonow.com/careers
+  platform: unsupported
+Coinbase:
+  careers_url: https://www.coinbase.com/careers
+  resolved_url: https://www.coinbase.com/en-in/careers
+  platform: greenhouse
+  board: coinbase
+  open_jobs: 245
+  found_by: guess
+Akamai:
+  careers_url: https://www.akamai.com/careers
+  platform: unsupported
+Autodesk:
+  careers_url: https://www.autodesk.com/careers
+  platform: unsupported
+Avalara:
+  careers_url: https://www.avalara.com/us/en/about/careers.html
+  platform: unsupported
+Cisco:
+  careers_url: https://jobs.cisco.com
+  resolved_url: https://careers.cisco.com/global/en
+  platform: unsupported
+  seen:
+  - phenom
+Cloudera:
+  careers_url: https://www.cloudera.com/careers.html
+  platform: unsupported
+Commvault:
+  careers_url: https://www.commvault.com/careers
+  platform: greenhouse
+  board: commvault
+  open_jobs: 63
+  found_by: guess
+Couchbase:
+  careers_url: https://www.couchbase.com/careers/
+  platform: unsupported
+Coupa:
+  careers_url: https://www.coupa.com/company/careers
+  resolved_url: https://www.coupa.com/company/careers/
+  platform: lever
+  board: coupa
+  open_jobs: 32
+  found_by: guess
+CrowdStrike:
+  careers_url: https://www.crowdstrike.com/careers/
+  platform: workday
+  host: crowdstrike.wd5.myworkdayjobs.com
+  tenant: crowdstrike
+  site: crowdstrikecareers
+  search: India
+  manual: true
+DigitalOcean:
+  careers_url: https://www.digitalocean.com/careers
+  platform: unsupported
+Electronic Arts:
+  careers_url: https://www.ea.com/careers
+  platform: unsupported
+F5:
+  careers_url: https://www.f5.com/company/careers
+  platform: unsupported
+Gainsight:
+  careers_url: https://www.gainsight.com/careers/
+  resolved_url: https://www.gainsight.com/company/careers/
+  platform: ashby
+  board: gainsight
+  open_jobs: 22
+  found_by: page
+GoTo (Gojek):
+  careers_url: https://www.gotocompany.com/en/careers
+  platform: unsupported
+Juniper / HPE:
+  careers_url: https://careers.hpe.com
+  resolved_url: https://careers.hpe.com/us/en
+  platform: unsupported
+  seen:
+  - phenom
+Lowe's India:
+  careers_url: https://talent.lowes.com/us/en/india
+  platform: unsupported
+  seen:
+  - phenom
+New Relic:
+  careers_url: https://newrelic.com/about/careers
+  resolved_url: https://newrelic.com/careers
+  platform: greenhouse
+  board: newrelic
+  open_jobs: 39
+  found_by: guess
+Oracle (OCI):
+  careers_url: https://careers.oracle.com
+  resolved_url: https://careers.oracle.com/en/sites/jobsearch
+  platform: unsupported
+Qualcomm:
+  careers_url: https://careers.qualcomm.com
+  resolved_url: https://careers.qualcomm.com/careers
+  platform: unsupported
+  seen:
+  - eightfold
+Red Hat:
+  careers_url: https://www.redhat.com/en/jobs
+  platform: workday
+  host: redhat.wd5.myworkdayjobs.com
+  tenant: redhat
+  site: jobs
+  open_jobs: 6
+  found_by: page
+SAP Labs:
+  careers_url: https://jobs.sap.com
+  resolved_url: https://jobs.sap.com/en/
+  platform: unsupported
+  seen:
+  - successfactors
+Sprinklr:
+  careers_url: https://www.sprinklr.com/careers/
+  platform: unsupported
+Sumo Logic:
+  careers_url: https://www.sumologic.com/company/careers/
+  resolved_url: https://www.sumologic.com/company/careers
+  platform: greenhouse
+  board: sumologic
+  open_jobs: 27
+  found_by: page
+Target India:
+  careers_url: https://india.target.com/careers
+  platform: unsupported
+Wayfair:
+  careers_url: https://www.wayfair.com/careers
+  resolved_url: https://www.aboutwayfair.com/careers
+  platform: unsupported
+Zendesk:
+  careers_url: https://www.zendesk.com/jobs/
+  resolved_url: https://www.zendesk.com/company/careers/
+  platform: unsupported
+Zscaler:
+  careers_url: https://www.zscaler.com/careers
+  platform: greenhouse
+  board: zscaler
+  open_jobs: 347
+  found_by: guess
+Zuora:
+  careers_url: https://www.zuora.com/careers/
+  platform: greenhouse
+  board: zuora
+  open_jobs: 47
+  found_by: guess
+eBay:
+  careers_url: https://jobs.ebayinc.com
+  resolved_url: https://careers.ebayinc.com/
+  platform: unsupported
+  seen:
+  - phenom
+Acko:
+  careers_url: https://www.acko.com/careers/
+  platform: unsupported
+Amagi:
+  careers_url: https://www.amagi.com/careers
+  platform: unsupported
+American Express:
+  careers_url: https://www.americanexpress.com/en-us/careers/
+  platform: unsupported
+  seen:
+  - eightfold
+Appsmith:
+  careers_url: https://www.appsmith.com/careers
+  platform: unsupported
+Cashfree Payments:
+  careers_url: https://www.cashfree.com/careers/
+  platform: unsupported
+Chargebee:
+  careers_url: https://www.chargebee.com/careers/
+  resolved_url: https://www.chargebee.com/company/careers/
+  platform: unsupported
+CleverTap:
+  careers_url: https://clevertap.com/careers/
+  platform: unsupported
+  seen:
+  - darwinbox
+CoinDCX:
+  careers_url: https://coindcx.com/careers
+  platform: unsupported
+CoinSwitch:
+  careers_url: https://coinswitch.co/careers
+  platform: unsupported
+Darwinbox:
+  careers_url: https://darwinbox.com/careers
+  platform: unsupported
+  seen:
+  - successfactors
+  - darwinbox
+Dhan (Raise):
+  careers_url: https://dhan.co/careers/
+  platform: unsupported
+Druva:
+  careers_url: https://www.druva.com/about/careers
+  resolved_url: https://www.druva.com/why-druva/explore/careers
+  platform: greenhouse
+  board: druva
+  open_jobs: 19
+  found_by: guess
+Fi Money:
+  careers_url: https://fi.money/careers
+  platform: lever
+  board: epifi
+  open_jobs: 0
+  found_by: page
+Freshworks:
+  careers_url: https://www.freshworks.com/company/careers/
+  platform: smartrecruiters
+  board: Freshworks
+  open_jobs: 111
+  found_by: page
+Glance:
+  careers_url: https://glance.com/careers
+  platform: greenhouse
+  board: glance
+  open_jobs: 25
+  found_by: page
+Hevo Data:
+  careers_url: https://hevodata.com/careers/
+  platform: lever
+  board: hevodata
+  open_jobs: 41
+  found_by: page
+HighRadius:
+  careers_url: https://www.highradius.com/careers/
+  resolved_url: https://www.highradius.com
+  platform: greenhouse
+  board: highradius
+  open_jobs: 61
+  found_by: guess
+INDmoney:
+  careers_url: https://www.indmoney.com/careers
+  platform: unsupported
+Icertis:
+  careers_url: https://www.icertis.com/company/careers/
+  platform: unsupported
+  seen:
+  - oracle-hcm
+InMobi:
+  careers_url: https://www.inmobi.com/company/careers
+  platform: greenhouse
+  board: inmobi
+  open_jobs: 68
+  found_by: guess
+JPMorgan Chase:
+  careers_url: https://careers.jpmorgan.com
+  resolved_url: https://www.jpmorganchase.com/careers?redirect=careers_jpm
+  platform: unsupported
+  seen:
+  - oracle-hcm
+Jar:
+  careers_url: https://www.myjar.app/careers
+  platform: unsupported
+Jupiter:
+  careers_url: https://jupiter.money/careers/
+  platform: unsupported
+  seen:
+  - keka
+Mastercard:
+  careers_url: https://careers.mastercard.com
+  resolved_url: https://careers.mastercard.com/us/en/
+  platform: unsupported
+  seen:
+  - phenom
+Mindtickle:
+  careers_url: https://www.mindtickle.com/careers/
+  resolved_url: https://jobs.lever.co/mindtickle
+  platform: lever
+  board: mindtickle
+  open_jobs: 17
+  found_by: page
+MoEngage:
+  careers_url: https://www.moengage.com/careers/
+  platform: unsupported
+Morgan Stanley:
+  careers_url: https://www.morganstanley.com/careers
+  resolved_url: https://www.morganstanley.com/people
+  platform: unsupported
+Nasdaq Technology:
+  careers_url: https://www.nasdaq.com/about/careers
+  platform: greenhouse
+  board: nasdaq
+  open_jobs: 135
+  found_by: guess
+Nium:
+  careers_url: https://www.nium.com/careers
+  platform: lever
+  board: nium
+  open_jobs: 38
+  found_by: page
+Observe.AI:
+  careers_url: https://www.observe.ai/careers
+  platform: greenhouse
+  board: observeai
+  open_jobs: 8
+  found_by: page
+OneCard:
+  careers_url: https://www.getonecard.app/careers/
+  platform: unsupported
+PayU:
+  careers_url: https://corporate.payu.com/careers/
+  platform: unsupported
+Perfios:
+  careers_url: https://www.perfios.com/careers
+  resolved_url: https://perfios.ai/careers/
+  platform: unsupported
+  seen:
+  - darwinbox
+Pine Labs:
+  careers_url: https://www.pinelabs.com/careers
+  platform: unsupported
+  manual: true
+  note: name guess matched a different company
+Setu:
+  careers_url: https://setu.co/careers
+  platform: unsupported
+ToolJet:
+  careers_url: https://www.tooljet.com/careers
+  resolved_url: https://wellfound.com/company/tooljet/jobs
+  platform: unsupported
+Uni Cards:
+  careers_url: https://www.uni.club/careers
+  resolved_url: https://www.uni.cards/careers/
+  platform: unsupported
+Uniphore:
+  careers_url: https://www.uniphore.com/careers/
+  platform: workday
+  host: uniphore.wd503.myworkdayjobs.com
+  tenant: uniphore
+  site: Uniphore
+  open_jobs: 7
+  found_by: page
+Upstox:
+  careers_url: https://upstox.com/careers/
+  platform: unsupported
+Whatfix:
+  careers_url: https://whatfix.com/careers/
+  platform: unsupported
+Wingify (VWO):
+  careers_url: https://wingify.com/careers
+  resolved_url: https://wingify.com/company/careers/
+  platform: unsupported
+  seen:
+  - keka
+Yellow.ai:
+  careers_url: https://yellow.ai/careers/
+  platform: unsupported
+slice:
+  careers_url: https://www.sliceit.com/careers
+  platform: unsupported
+  manual: true
+  note: name guess matched a different company
+smallcase:
+  careers_url: https://www.smallcase.com/careers
+  resolved_url: https://www.smallcase.com/404
+  platform: unsupported
+Cars24:
+  careers_url: https://www.cars24.com/careers/
+  platform: unsupported
+Cult.fit:
+  careers_url: https://www.cult.fit/careers
+  resolved_url: https://careers.cult.fit/cult/
+  platform: unsupported
+Delhivery:
+  careers_url: https://www.delhivery.com/careers
+  platform: unsupported
+Games24x7:
+  careers_url: https://www.games24x7.com/careers/
+  resolved_url: https://www.games24x7.com/careers
+  platform: unsupported
+Hotstar (JioStar):
+  careers_url: https://careers.hotstar.com
+  resolved_url: https://jiostar.wd102.myworkdayjobs.com/JioStar
+  platform: workday
+  host: jiostar.wd102.myworkdayjobs.com
+  tenant: jiostar
+  site: JioStar
+  open_jobs: 40
+  found_by: page
+Lenskart:
+  careers_url: https://www.lenskart.com/careers
+  platform: unsupported
+MPL:
+  careers_url: https://www.mpl.live/careers
+  platform: unsupported
+MakeMyTrip:
+  careers_url: https://careers.makemytrip.com
+  resolved_url: https://careers.makemytrip.com/
+  platform: unsupported
+Nykaa:
+  careers_url: https://www.nykaa.com/careers
+  platform: unsupported
+OfBusiness:
+  careers_url: https://www.ofbusiness.com/careers
+  platform: unsupported
+Ola / Krutrim:
+  careers_url: https://www.olacabs.com/careers
+  platform: unsupported
+Plum:
+  careers_url: https://www.plumhq.com/careers
+  platform: unsupported
+Pocket FM:
+  careers_url: https://pocketfm.com/careers
+  platform: lever
+  board: pocketfm
+  open_jobs: 14
+  found_by: guess
+Rapido:
+  careers_url: https://www.rapido.bike/Careers
+  platform: unsupported
+  seen:
+  - darwinbox
+Scaler:
+  careers_url: https://www.scaler.com/careers/
+  platform: unsupported
+  manual: true
+  note: name guess matched a different company
+ShareChat / Moj:
+  careers_url: https://sharechat.com/careers
+  platform: unsupported
+Spinny:
+  careers_url: https://www.spinny.com/careers/
+  platform: unsupported
+Tata Digital (Tata Neu):
+  careers_url: https://www.tatadigital.com/careers
+  resolved_url: https://www.tataneu.com/careers
+  platform: unsupported
+Udaan:
+  careers_url: https://udaan.com/careers
+  platform: unsupported
+  seen:
+  - 'fetch-error: ConnectTimeout'
+Ultrahuman:
+  careers_url: https://www.ultrahuman.com/careers/
+  platform: unsupported
+  seen:
+  - zoho-recruit
+Urban Company:
+  careers_url: https://careers.urbancompany.com
+  resolved_url: https://careers.urbancompany.com/
+  platform: unsupported
+Zetwerk:
+  careers_url: https://www.zetwerk.com/careers/
+  platform: unsupported
+Airbyte:
+  careers_url: https://airbyte.com/careers
+  resolved_url: https://airbyte.com/company/careers
+  platform: ashby
+  board: airbyte
+  open_jobs: 12
+  found_by: guess
+Alchemy:
+  careers_url: https://www.alchemy.com/careers
+  platform: ashby
+  board: alchemy
+  open_jobs: 14
+  found_by: page
+Automattic:
+  careers_url: https://automattic.com/work-with-us/
+  platform: unsupported
+Binance:
+  careers_url: https://www.binance.com/en/careers
+  platform: greenhouse
+  board: binance
+  open_jobs: 237
+  found_by: guess
+Buffer:
+  careers_url: https://buffer.com/journey
+  platform: ashby
+  board: buffer
+  open_jobs: 2
+  found_by: guess
+Cal.com:
+  careers_url: https://cal.com/jobs
+  platform: unsupported
+Canonical (Ubuntu):
+  careers_url: https://canonical.com/careers
+  platform: greenhouse
+  board: canonical
+  open_jobs: 320
+  found_by: page
+Chainlink Labs:
+  careers_url: https://chainlinklabs.com/careers
+  platform: unsupported
+Consensys:
+  careers_url: https://consensys.io/careers
+  resolved_url: https://consensys.com/careers
+  platform: greenhouse
+  board: consensys
+  open_jobs: 10
+  found_by: guess
+Deel:
+  careers_url: https://www.deel.com/careers
+  resolved_url: https://www.deel.com/careers/
+  platform: unsupported
+Docker:
+  careers_url: https://www.docker.com/careers/
+  platform: ashby
+  board: docker
+  open_jobs: 36
+  found_by: guess
+Doist (Todoist):
+  careers_url: https://doist.com/careers
+  resolved_url: https://www.todoist.com/careers
+  platform: unsupported
+DuckDuckGo:
+  careers_url: https://duckduckgo.com/hiring
+  platform: unsupported
+Elastic:
+  careers_url: https://www.elastic.co/careers
+  platform: greenhouse
+  board: elastic
+  open_jobs: 335
+  found_by: guess
+GitLab:
+  careers_url: https://about.gitlab.com/jobs/
+  platform: greenhouse
+  board: gitlab
+  open_jobs: 226
+  found_by: guess
+Grafana Labs:
+  careers_url: https://grafana.com/about/careers/
+  resolved_url: https://grafana.com/careers/
+  platform: greenhouse
+  board: grafanalabs
+  open_jobs: 117
+  found_by: guess
+Kraken:
+  careers_url: https://www.kraken.com/careers
+  platform: unsupported
+Mattermost:
+  careers_url: https://mattermost.com/careers/
+  resolved_url: https://mattermost.com/company/careers/
+  platform: greenhouse
+  board: mattermost
+  open_jobs: 10
+  found_by: page
+Mozilla:
+  careers_url: https://www.mozilla.org/en-US/careers/
+  platform: greenhouse
+  board: mozilla
+  open_jobs: 126
+  found_by: guess
+Netlify:
+  careers_url: https://www.netlify.com/careers/
+  platform: greenhouse
+  board: netlify
+  open_jobs: 5
+  found_by: page
+Novu:
+  careers_url: https://novu.co/careers
+  resolved_url: https://www.novu.co/careers/
+  platform: unsupported
+Oyster HR:
+  careers_url: https://www.oysterhr.com/careers
+  platform: ashby
+  board: oyster
+  open_jobs: 16
+  found_by: page
+Plane:
+  careers_url: https://plane.so/careers
+  platform: ashby
+  board: plane
+  open_jobs: 37
+  found_by: guess
+Polygon Labs:
+  careers_url: https://polygon.technology/careers
+  platform: ashby
+  board: polygon-labs
+  open_jobs: 7
+  found_by: guess
+PostHog:
+  careers_url: https://posthog.com/careers
+  platform: ashby
+  board: posthog
+  open_jobs: 11
+  found_by: guess
+Remote.com:
+  careers_url: https://remote.com/careers
+  platform: unsupported
+Sourcegraph:
+  careers_url: https://sourcegraph.com/jobs
+  platform: greenhouse
+  board: sourcegraph91
+  open_jobs: 9
+  found_by: page
+Supabase:
+  careers_url: https://supabase.com/careers
+  platform: ashby
+  board: supabase
+  open_jobs: 81
+  found_by: page
+Toggl:
+  careers_url: https://toggl.com/jobs/
+  resolved_url: https://toggl.com/jobs
+  platform: unsupported
+Vercel:
+  careers_url: https://vercel.com/careers
+  platform: greenhouse
+  board: vercel
+  open_jobs: 77
+  found_by: page
+Wikimedia Foundation:
+  careers_url: https://wikimediafoundation.org/about/jobs/
+  resolved_url: https://wikimediafoundation.org/jobs/
+  platform: greenhouse
+  board: wikimedia
+  open_jobs: 16
+  found_by: guess
+Zapier:
+  careers_url: https://zapier.com/jobs
+  platform: ashby
+  board: zapier
+  open_jobs: 6
+  found_by: page
+Deutsche Telekom Digital Labs:
+  careers_url: https://dtdl.in/careers
+  platform: unsupported
+Gartner Digital:
+  careers_url: https://jobs.gartner.com
+  resolved_url: https://jobs.gartner.com/
+  platform: unsupported
+Optum / UnitedHealth (Optum Tech):
+  careers_url: https://careers.unitedhealthgroup.com
+  resolved_url: https://careers.unitedhealthgroup.com/search-jobs
+  platform: unsupported
+Philips Innovation Campus:
+  careers_url: https://www.careers.philips.com
+  resolved_url: https://www.careers.philips.com/in/en
+  platform: unsupported
+  seen:
+  - phenom
+Rakuten India:
+  careers_url: https://rakuten.co.in/careers
+  platform: unsupported
+  seen:
+  - 'fetch-error: ConnectionError'
+Samsung R&D:
+  careers_url: https://research.samsung.com/careers
+  platform: unsupported
+Siemens Healthineers:
+  careers_url: https://jobs.siemens-healthineers.com
+  resolved_url: https://careers.siemens-healthineers.com/global/en
+  platform: unsupported
+  seen:
+  - phenom
+Tesco Technology:
+  careers_url: https://www.tesco-careers.com
+  resolved_url: https://www.tesco.com/careers/en-GB
+  platform: unsupported
+Thomson Reuters:
+  careers_url: https://careers.thomsonreuters.com
+  platform: workday
+  host: thomsonreuters.wd5.myworkdayjobs.com
+  tenant: thomsonreuters
+  site: External_Career_Site
+  search: India
+  manual: true
+Veritas / Cohesity:
+  careers_url: https://www.veritas.com/company/careers
+  resolved_url: https://careers.cohesity.com/
+  platform: unsupported
+Angel One:
+  careers_url: https://www.angelone.in/careers
+  platform: unsupported
+BharatPe:
+  careers_url: https://bharatpe.com/careers
+  platform: unsupported
+  seen:
+  - darwinbox
+Digit Insurance:
+  careers_url: https://www.godigit.com/careers
+  platform: unsupported
+  seen:
+  - darwinbox
+Exotel:
+  careers_url: https://exotel.com/careers/
+  resolved_url: https://exotel.com/about-us/careers/
+  platform: unsupported
+FarEye:
+  careers_url: https://fareye.com/careers
+  resolved_url: https://fareye.com/about/careers
+  platform: unsupported
+Gupshup:
+  careers_url: https://www.gupshup.io/careers
+  resolved_url: https://www.gupshup.ai:443/careers
+  platform: unsupported
+Haptik:
+  careers_url: https://www.haptik.ai/careers
+  platform: unsupported
+  seen:
+  - freshteam
+InsuranceDekho:
+  careers_url: https://www.insurancedekho.com/careers
+  resolved_url: https://www.insurancedekho.com/
+  platform: unsupported
+  seen:
+  - darwinbox
+KreditBee:
+  careers_url: https://www.kreditbee.in/careers
+  platform: unsupported
+LambdaTest:
+  careers_url: https://www.lambdatest.com/careers
+  resolved_url: https://www.testmuai.com/career/
+  platform: unsupported
+LeadSquared:
+  careers_url: https://www.leadsquared.com/careers/
+  platform: unsupported
+  seen:
+  - darwinbox
+LocoNav:
+  careers_url: https://loconav.com/careers
+  platform: unsupported
+M2P Fintech:
+  careers_url: https://m2pfintech.com/careers/
+  resolved_url: https://careers.m2pfintech.com
+  platform: unsupported
+MobiKwik:
+  careers_url: https://www.mobikwik.com/careers
+  platform: unsupported
+Mudrex:
+  careers_url: https://mudrex.com/careers
+  resolved_url: https://mudrex.com/
+  platform: unsupported
+Netcore Cloud:
+  careers_url: https://netcorecloud.com/careers/
+  resolved_url: https://netcore.ai/careers/
+  platform: unsupported
+Paytm:
+  careers_url: https://paytm.com/careers/
+  platform: lever
+  board: paytm
+  open_jobs: 191
+  found_by: page
+PolicyBazaar (PB Fintech):
+  careers_url: https://www.policybazaar.com/careers/
+  platform: unsupported
+Rupeek:
+  careers_url: https://rupeek.com/careers
+  platform: unsupported
+Spyne:
+  careers_url: https://www.spyne.ai/careers
+  resolved_url: https://www.spyne.ai:443/404
+  platform: unsupported
+  seen:
+  - keka
+WebEngage:
+  careers_url: https://webengage.com/careers/
+  resolved_url: https://webengage.com/current-openings/
+  platform: unsupported
+  seen:
+  - keka
+Zerodha:
+  careers_url: https://zerodha.com/careers/
+  resolved_url: https://careers.zerodha.com
+  platform: unsupported
+Zluri:
+  careers_url: https://www.zluri.com/careers
+  platform: unsupported
+  seen:
+  - keka
+Zoho:
+  careers_url: https://www.zoho.com/careers/
+  platform: unsupported
+Airtel Digital / Xstream:
+  careers_url: https://www.airtel.in/careers
+  resolved_url: https://careers.airtel.com
+  platform: unsupported
+Ather Energy:
+  careers_url: https://www.atherenergy.com/careers
+  resolved_url: https://careers.atherenergy.com/
+  platform: unsupported
+BigBasket:
+  careers_url: https://careers.bigbasket.com
+  resolved_url: https://careers.bigbasket.com/
+  platform: unsupported
+  seen:
+  - darwinbox
+Classplus:
+  careers_url: https://classplusapp.com/careers
+  platform: unsupported
+DealShare:
+  careers_url: https://www.dealshare.in/careers
+  platform: unsupported
+Eruditus:
+  careers_url: https://eruditus.com/careers/
+  platform: unsupported
+Fynd:
+  careers_url: https://www.fynd.com/careers
+  platform: unsupported
+HealthifyMe:
+  careers_url: https://www.healthifyme.com/careers/
+  platform: unsupported
+  seen:
+  - darwinbox
+Info Edge (Naukri):
+  careers_url: https://careers.infoedge.in
+  resolved_url: https://careers.infoedge.com/
+  platform: unsupported
+Infra.Market:
+  careers_url: https://www.infra.market/careers
+  resolved_url: https://infra.market/careers/
+  platform: unsupported
+Jio Platforms:
+  careers_url: https://careers.jio.com
+  resolved_url: https://careers.jio.com/
+  platform: unsupported
+Jumbotail:
+  careers_url: https://jumbotail.com/careers
+  resolved_url: https://jumbotail.com/careers/
+  platform: unsupported
+Khatabook:
+  careers_url: https://khatabook.com/careers
+  resolved_url: https://khatabook.com/hiring/
+  platform: unsupported
+Kuku FM:
+  careers_url: https://kukufm.com/careers
+  resolved_url: https://kuku.app/careers/
+  platform: unsupported
+Leap Finance:
+  careers_url: https://leapfinance.com/careers
+  platform: unsupported
+  manual: true
+  note: name guess matched a different company
+Licious:
+  careers_url: https://www.licious.in/careers
+  platform: unsupported
+Moglix:
+  careers_url: https://www.moglix.com/careers
+  platform: unsupported
+OYO:
+  careers_url: https://www.oyorooms.com/careers/
+  resolved_url: https://www.oyorooms.com/
+  platform: unsupported
+Ola Electric:
+  careers_url: https://www.olaelectric.com/careers
+  platform: unsupported
+Park+:
+  careers_url: https://parkplus.io/careers
+  platform: unsupported
+  manual: true
+  note: name guess matched a different company
+Physics Wallah:
+  careers_url: https://www.pw.live/careers
+  platform: unsupported
+Practo:
+  careers_url: https://www.practo.com/careers
+  resolved_url: https://careers.practo.com/practo/
+  platform: unsupported
+Pristyn Care:
+  careers_url: https://www.pristyncare.com/careers/
+  platform: unsupported
+Purplle:
+  careers_url: https://www.purplle.com/careers
+  platform: unsupported
+Tata 1mg:
+  careers_url: https://www.1mg.com/careers
+  platform: unsupported
+Testbook:
+  careers_url: https://testbook.com/careers
+  platform: unsupported
+Times Internet:
+  careers_url: https://careers.timesinternet.in
+  platform: unsupported
+  seen:
+  - 'fetch-error: ConnectionError'
+Unacademy:
+  careers_url: https://unacademy.com/careers
+  platform: unsupported
+  seen:
+  - darwinbox
+ixigo:
+  careers_url: https://www.ixigo.com/careers
+  resolved_url: https://careers.ixigo.com/
+  platform: unsupported
+upGrad:
+  careers_url: https://www.upgrad.com/careers/
+  platform: unsupported
+  seen:
+  - darwinbox

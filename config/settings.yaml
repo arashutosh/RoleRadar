@@ -1,0 +1,71 @@
+# Tracker settings. Secrets (API key, SMTP password) live in GitHub Actions secrets, not here.
+
+# Where match digests are sent. The EMAIL_TO secret, if set, overrides this.
+email_to: arashutosh01@gmail.com
+
+model: claude-opus-5-5
+triage_effort: low        # quick pass over job titles
+scoring_effort: medium    # full read of each job description
+
+# Jobs scoring at or above this (0-100) are emailed.
+min_score: 70
+
+# Upper bound on full job-description reads per run, to keep cost predictable.
+# Anything over the cap is left unseen and picked up on the next run.
+max_scored_per_run: 120
+
+# Cheap rule-based location filter applied before Claude sees anything.
+location:
+  # Any of these (case-insensitive) in the job location keeps it.
+  cities: [bengaluru, bangalore]
+  # A location that says India (or India + remote) but names no city is kept, since it may be Bengaluru.
+  # It is dropped if it names one of these other Indian cities instead.
+  other_cities:
+    - gurgaon
+    - gurugram
+    - noida
+    - delhi
+    - hyderabad
+    - pune
+    - mumbai
+    - chennai
+    - kolkata
+    - ahmedabad
+    - jaipur
+    - kochi
+    - trivandrum
+    - thiruvananthapuram
+    - coimbatore
+    - chandigarh
+    - mohali
+    - vadodara
+    - bhubaneswar
+    - indore
+    - mysore
+    - mysuru
+  # A remote job is kept only if its location is just "Remote" or also names one of these.
+  remote_words: [remote, anywhere, distributed]
+  remote_ok: [global, worldwide, anywhere, apac, asia]
+  keep_blank: true          # keep jobs with no location listed
+
+# Titles containing any of these are skipped without asking Claude.
+title_exclude:
+  - sales
+  - account executive
+  - account manager
+  - recruiter
+  - talent acquisition
+  - marketing
+  - legal
+  - counsel
+  - accountant
+  - finance
+  - payroll
+  - human resources
+  - hr business partner
+  - customer success
+  - intern
+  - director
+  - vice president
+  - " vp"
+  - head of
