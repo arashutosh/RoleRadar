@@ -1,12 +1,12 @@
 {
- "last_run": "2026-12-20T09:39:41+00:00",
+ "last_run": "2026-12-20T17:32:05+00:00",
  "last_stats": {
-  "companies_failed": 3,
-  "companies_ok": 72,
-  "deferred": 1044,
-  "new_jobs": 1167,
+  "companies_failed": 5,
+  "companies_ok": 70,
+  "deferred": 1041,
+  "new_jobs": 1163,
   "scored": 0,
-  "triaged": 1164
+  "triaged": 1161
  },
  "matches": [],
  "seen": {
@@ -2129,6 +2129,7 @@
   "greenhouse:airbnb:8501993": "2026-12-19",
   "greenhouse:airbnb:8502033": "2026-12-19",
   "greenhouse:airbnb:8502065": "2026-12-19",
+  "greenhouse:airbnb:8505589": "2026-12-20",
   "greenhouse:binance:5002218101": "2026-12-15",
   "greenhouse:binance:5002226101": "2026-12-15",
   "greenhouse:binance:5002232101": "2026-12-15",
@@ -6134,6 +6135,7 @@
   "greenhouse:rubrik:8494805": "2026-12-19",
   "greenhouse:rubrik:8494864": "2026-12-19",
   "greenhouse:rubrik:8498463": "2026-12-18",
+  "greenhouse:rubrik:8500149": "2026-12-20",
   "greenhouse:rubrik:8500174": "2026-12-18",
   "greenhouse:rubrik:8500724": "2026-12-18",
   "greenhouse:rubrik:8500726": "2026-12-18",
