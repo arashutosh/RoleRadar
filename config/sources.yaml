@@ -1,9 +1,12 @@
 Adobe:
   careers_url: https://careers.adobe.com
   resolved_url: https://careers.adobe.com/us/en
-  platform: unsupported
-  seen:
-  - phenom
+  platform: workday
+  host: adobe.wd5.myworkdayjobs.com
+  tenant: adobe
+  site: external_experienced
+  open_jobs: 60
+  found_by: link https://careers.adobe.com/us/en/c/marketing-and-strategy-jobs
 Agoda:
   careers_url: https://careersatagoda.com
   resolved_url: https://careersatagoda.com/
@@ -62,7 +65,7 @@ Fivetran:
   found_by: guess
 GitHub:
   careers_url: https://www.github.careers
-  resolved_url: https://www.github.careers/careers-home
+  resolved_url: https://github.com/github-outreach/careers-site-unavailable
   platform: unsupported
   seen:
   - icims
@@ -78,7 +81,7 @@ Google:
   manual: true
 Grab:
   careers_url: https://grab.careers
-  resolved_url: https://www.grab.careers/en/
+  resolved_url: https://www.grab.careers/
   platform: unsupported
 Harness:
   careers_url: https://www.harness.io/company/careers
@@ -123,7 +126,6 @@ Palo Alto Networks:
   platform: unsupported
 Rippling:
   careers_url: https://www.rippling.com/careers
-  resolved_url: https://www.rippling.com/en-IN/careers
   platform: unsupported
 Rubrik:
   careers_url: https://www.rubrik.com/company/careers
@@ -172,9 +174,8 @@ Uber:
   platform: unsupported
 Visa:
   careers_url: https://corporate.visa.com/en/jobs/
+  resolved_url: https://visa.wd5.myworkdayjobs.com/Visa
   platform: unsupported
-  seen:
-  - 'fetch-error: RetryError'
 Walmart Global Tech:
   careers_url: https://careers.walmart.com
   resolved_url: https://careers.walmart.com/us/en/home
@@ -197,6 +198,8 @@ Airwallex:
 Arcesium:
   careers_url: https://www.arcesium.com/careers
   platform: unsupported
+  seen:
+  - 'fetch-error: RetryError'
 Atlan:
   careers_url: https://atlan.com/careers/
   platform: ashby
@@ -237,6 +240,7 @@ Hasura:
   platform: unsupported
 Innovaccer:
   careers_url: https://innovaccer.com/careers
+  resolved_url: https://innovaccer.ai:443/careers
   platform: unsupported
 Juspay:
   careers_url: https://juspay.io/careers
@@ -305,7 +309,6 @@ Zeta:
   found_by: guess
 Dream Sports (Dream11):
   careers_url: https://www.dreamsports.group/careers
-  resolved_url: https://www.dreamsports.group/lifeatdreamsports
   platform: unsupported
 Eternal (Zomato / Blinkit):
   careers_url: https://www.zomato.com/careers
@@ -390,7 +393,12 @@ Electronic Arts:
   platform: unsupported
 F5:
   careers_url: https://www.f5.com/company/careers
-  platform: unsupported
+  platform: workday
+  host: ffive.wd5.myworkdayjobs.com
+  tenant: ffive
+  site: f5jobs
+  open_jobs: 48
+  found_by: page
 Gainsight:
   careers_url: https://www.gainsight.com/careers/
   resolved_url: https://www.gainsight.com/company/careers/
@@ -445,7 +453,12 @@ SAP Labs:
   - successfactors
 Sprinklr:
   careers_url: https://www.sprinklr.com/careers/
-  platform: unsupported
+  platform: workday
+  host: sprinklr.wd1.myworkdayjobs.com
+  tenant: sprinklr
+  site: careers
+  open_jobs: 17
+  found_by: link https://www.sprinklr.com/careers/our-benefits/
 Sumo Logic:
   careers_url: https://www.sumologic.com/company/careers/
   resolved_url: https://www.sumologic.com/company/careers
@@ -458,8 +471,9 @@ Target India:
   platform: unsupported
 Wayfair:
   careers_url: https://www.wayfair.com/careers
-  resolved_url: https://www.aboutwayfair.com/careers
   platform: unsupported
+  seen:
+  - 'fetch-error: RetryError'
 Zendesk:
   careers_url: https://www.zendesk.com/jobs/
   resolved_url: https://www.zendesk.com/company/careers/
@@ -516,6 +530,7 @@ CoinSwitch:
   platform: unsupported
 Darwinbox:
   careers_url: https://darwinbox.com/careers
+  resolved_url: https://darwinbox.com/en-us/careers
   platform: unsupported
   seen:
   - successfactors
@@ -567,8 +582,6 @@ INDmoney:
 Icertis:
   careers_url: https://www.icertis.com/company/careers/
   platform: unsupported
-  seen:
-  - oracle-hcm
 InMobi:
   careers_url: https://www.inmobi.com/company/careers
   platform: greenhouse
@@ -609,6 +622,8 @@ Morgan Stanley:
   careers_url: https://www.morganstanley.com/careers
   resolved_url: https://www.morganstanley.com/people
   platform: unsupported
+  seen:
+  - eightfold
 Nasdaq Technology:
   careers_url: https://www.nasdaq.com/about/careers
   platform: greenhouse
@@ -650,7 +665,10 @@ Setu:
 ToolJet:
   careers_url: https://www.tooljet.com/careers
   resolved_url: https://wellfound.com/company/tooljet/jobs
-  platform: unsupported
+  platform: recruitee
+  board: mailerlite
+  open_jobs: 5
+  found_by: link https://wellfound.com/jobs/5206229-legal-counsel
 Uni Cards:
   careers_url: https://www.uni.club/careers
   resolved_url: https://www.uni.cards/careers/
@@ -712,6 +730,7 @@ Hotstar (JioStar):
   found_by: page
 Lenskart:
   careers_url: https://www.lenskart.com/careers
+  resolved_url: https://www.lenskart.com/en-us/careers
   platform: unsupported
 MPL:
   careers_url: https://www.mpl.live/careers
@@ -762,7 +781,7 @@ Udaan:
   careers_url: https://udaan.com/careers
   platform: unsupported
   seen:
-  - 'fetch-error: ConnectTimeout'
+  - 'fetch-error: ConnectionError'
 Ultrahuman:
   careers_url: https://www.ultrahuman.com/careers/
   platform: unsupported
@@ -959,7 +978,7 @@ Optum / UnitedHealth (Optum Tech):
   platform: unsupported
 Philips Innovation Campus:
   careers_url: https://www.careers.philips.com
-  resolved_url: https://www.careers.philips.com/in/en
+  resolved_url: https://www.careers.philips.com/na/en
   platform: unsupported
   seen:
   - phenom
@@ -999,13 +1018,9 @@ Angel One:
 BharatPe:
   careers_url: https://bharatpe.com/careers
   platform: unsupported
-  seen:
-  - darwinbox
 Digit Insurance:
   careers_url: https://www.godigit.com/careers
   platform: unsupported
-  seen:
-  - darwinbox
 Exotel:
   careers_url: https://exotel.com/careers/
   resolved_url: https://exotel.com/about-us/careers/
@@ -1097,8 +1112,9 @@ Zoho:
   platform: unsupported
 Airtel Digital / Xstream:
   careers_url: https://www.airtel.in/careers
-  resolved_url: https://careers.airtel.com
   platform: unsupported
+  seen:
+  - 'fetch-error: ConnectTimeout'
 Ather Energy:
   careers_url: https://www.atherenergy.com/careers
   resolved_url: https://careers.atherenergy.com/
@@ -1132,7 +1148,6 @@ Info Edge (Naukri):
   platform: unsupported
 Infra.Market:
   careers_url: https://www.infra.market/careers
-  resolved_url: https://infra.market/careers/
   platform: unsupported
 Jio Platforms:
   careers_url: https://careers.jio.com
@@ -1140,7 +1155,6 @@ Jio Platforms:
   platform: unsupported
 Jumbotail:
   careers_url: https://jumbotail.com/careers
-  resolved_url: https://jumbotail.com/careers/
   platform: unsupported
 Khatabook:
   careers_url: https://khatabook.com/careers
