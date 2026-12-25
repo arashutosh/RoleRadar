@@ -1,12 +1,12 @@
 {
- "last_run": "2026-12-25T10:57:55+00:00",
+ "last_run": "2026-12-25T19:00:02+00:00",
  "last_stats": {
   "companies_failed": 6,
   "companies_ok": 73,
-  "deferred": 997,
-  "new_jobs": 1122,
+  "deferred": 1004,
+  "new_jobs": 1125,
   "scored": 0,
-  "triaged": 1117
+  "triaged": 1124
  },
  "matches": [],
  "seen": {
@@ -2499,6 +2499,7 @@
   "greenhouse:binance:5086691101": "2026-12-22",
   "greenhouse:binance:5088009101": "2026-12-24",
   "greenhouse:binance:5088017101": "2026-12-24",
+  "greenhouse:binance:5088224101": "2026-12-25",
   "greenhouse:binance:5088388101": "2026-12-24",
   "greenhouse:binance:5088393101": "2026-12-24",
   "greenhouse:canonical:1747487": "2026-12-15",
