@@ -1,12 +1,12 @@
 {
- "last_run": "2026-12-24T19:12:27+00:00",
+ "last_run": "2026-12-25T10:57:55+00:00",
  "last_stats": {
   "companies_failed": 6,
   "companies_ok": 73,
-  "deferred": 1006,
-  "new_jobs": 1142,
+  "deferred": 997,
+  "new_jobs": 1122,
   "scored": 0,
-  "triaged": 1126
+  "triaged": 1117
  },
  "matches": [],
  "seen": {
@@ -1124,6 +1124,7 @@
   "ashby:snowflake:7a085d1a-9732-4322-a997-fb14dbce5a9c": "2026-12-15",
   "ashby:snowflake:7ac52393-1247-4eaf-8363-64760e7cd401": "2026-12-16",
   "ashby:snowflake:7b43d330-5158-49be-bf09-aaa1d984238e": "2026-12-15",
+  "ashby:snowflake:7c2df064-0f9b-4ff8-b170-90ca2a0fd9db": "2026-12-25",
   "ashby:snowflake:7cfc07dd-927e-4bb5-8a31-a4028cc00a17": "2026-12-15",
   "ashby:snowflake:7d56d42e-4157-47df-81b3-d5e2f5abacde": "2026-12-15",
   "ashby:snowflake:7d81a1dc-eab3-4d97-89b8-a031c5a7e7e2": "2026-12-15",
@@ -2489,6 +2490,7 @@
   "greenhouse:binance:5079971101": "2026-12-16",
   "greenhouse:binance:5080168101": "2026-12-21",
   "greenhouse:binance:5080497101": "2026-12-17",
+  "greenhouse:binance:5081491101": "2026-12-25",
   "greenhouse:binance:5082396101": "2026-12-17",
   "greenhouse:binance:5082464101": "2026-12-22",
   "greenhouse:binance:5082735101": "2026-12-18",
@@ -8031,6 +8033,7 @@
   "lever:nium:e7639547-dba6-4d9b-896b-faa785ccb549": "2026-12-15",
   "lever:nium:f28dfd96-414a-43f5-9f6a-1fe1c73dd0db": "2026-12-15",
   "lever:nium:f794feb9-259c-4211-a99b-244c5d2074f0": "2026-12-15",
+  "lever:nium:f9a03a19-4721-48cd-8c94-b2169d4a888f": "2026-12-25",
   "lever:nium:ff074124-3eb2-42c7-bb86-44b1bc2f8bb3": "2026-12-15",
   "lever:paytm:0110fe33-f00f-409b-bf8d-bd6486419077": "2026-12-15",
   "lever:paytm:0196d8f3-c3dd-40a0-b2d2-ef364c727733": "2026-12-15",
@@ -8619,6 +8622,8 @@
   "workday:jiostar/JioStar:JR12770": "2026-12-21",
   "workday:jiostar/JioStar:JR12772-1": "2026-12-21",
   "workday:jiostar/JioStar:JR12777": "2026-12-23",
+  "workday:jiostar/JioStar:JR12784": "2026-12-25",
+  "workday:jiostar/JioStar:JR12785": "2026-12-25",
   "workday:postman/careers:JR1000041": "2026-12-15",
   "workday:postman/careers:JR1000044": "2026-12-15",
   "workday:postman/careers:JR1000067": "2026-12-15",
