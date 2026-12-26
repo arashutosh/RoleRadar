@@ -1,12 +1,12 @@
 {
- "last_run": "2026-12-26T10:29:35+00:00",
+ "last_run": "2026-12-26T17:53:48+00:00",
  "last_stats": {
-  "companies_failed": 6,
-  "companies_ok": 73,
-  "deferred": 998,
-  "new_jobs": 1119,
+  "companies_failed": 5,
+  "companies_ok": 74,
+  "deferred": 1031,
+  "new_jobs": 1152,
   "scored": 0,
-  "triaged": 1118
+  "triaged": 1151
  },
  "matches": [],
  "seen": {
@@ -8391,6 +8391,7 @@
   "workday:adobe/external_experienced:R173719": "2026-12-23",
   "workday:adobe/external_experienced:R173771": "2026-12-23",
   "workday:adobe/external_experienced:R173775-1": "2026-12-23",
+  "workday:adobe/external_experienced:R173877": "2026-12-26",
   "workday:adobe/external_experienced:R173883": "2026-12-23",
   "workday:adobe/external_experienced:R173915": "2026-12-23",
   "workday:adobe/external_experienced:R173917": "2026-12-23",
