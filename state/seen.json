@@ -1,12 +1,12 @@
 {
- "last_run": "2026-12-25T19:00:02+00:00",
+ "last_run": "2026-12-26T10:29:35+00:00",
  "last_stats": {
   "companies_failed": 6,
   "companies_ok": 73,
-  "deferred": 1004,
-  "new_jobs": 1125,
+  "deferred": 998,
+  "new_jobs": 1119,
   "scored": 0,
-  "triaged": 1124
+  "triaged": 1118
  },
  "matches": [],
  "seen": {
@@ -8637,6 +8637,7 @@
   "workday:redhat/jobs:R-060200-1": "2026-12-23",
   "workday:redhat/jobs:R-060218-2": "2026-12-17",
   "workday:redhat/jobs:R-060236-2": "2026-12-23",
+  "workday:redhat/jobs:R-060985-1": "2026-12-26",
   "workday:redhat/jobs:R-061138": "2026-12-17",
   "workday:redhat/jobs:R-061139": "2026-12-17",
   "workday:salesforce/External_Career_Site:JR264438-1": "2026-12-15",
