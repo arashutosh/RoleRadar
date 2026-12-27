@@ -1,12 +1,12 @@
 {
- "last_run": "2026-12-26T17:53:48+00:00",
+ "last_run": "2026-12-27T10:38:24+00:00",
  "last_stats": {
-  "companies_failed": 5,
-  "companies_ok": 74,
-  "deferred": 1031,
-  "new_jobs": 1152,
+  "companies_failed": 2,
+  "companies_ok": 77,
+  "deferred": 1055,
+  "new_jobs": 1179,
   "scored": 0,
-  "triaged": 1151
+  "triaged": 1175
  },
  "matches": [],
  "seen": {
@@ -8488,6 +8488,7 @@
   "workday:ffive/f5jobs:RP1039577": "2026-12-21",
   "workday:ffive/f5jobs:RP1039643": "2026-12-21",
   "workday:ffive/f5jobs:RP1039676": "2026-12-21",
+  "workday:ffive/f5jobs:RP1039732": "2026-12-27",
   "workday:ffive/f5jobs:RP1039751": "2026-12-21",
   "workday:ffive/f5jobs:RP1039768": "2026-12-21",
   "workday:ffive/f5jobs:RP1039778": "2026-12-23",
@@ -8503,6 +8504,7 @@
   "workday:jiostar/JioStar:JR10354": "2026-12-15",
   "workday:jiostar/JioStar:JR10373": "2026-12-15",
   "workday:jiostar/JioStar:JR10378": "2026-12-24",
+  "workday:jiostar/JioStar:JR11845": "2026-12-27",
   "workday:jiostar/JioStar:JR11864": "2026-12-15",
   "workday:jiostar/JioStar:JR11893": "2026-12-24",
   "workday:jiostar/JioStar:JR11903": "2026-12-24",
@@ -8624,6 +8626,7 @@
   "workday:jiostar/JioStar:JR12770": "2026-12-21",
   "workday:jiostar/JioStar:JR12772-1": "2026-12-21",
   "workday:jiostar/JioStar:JR12777": "2026-12-23",
+  "workday:jiostar/JioStar:JR12783": "2026-12-27",
   "workday:jiostar/JioStar:JR12784": "2026-12-25",
   "workday:jiostar/JioStar:JR12785": "2026-12-25",
   "workday:postman/careers:JR1000041": "2026-12-15",
@@ -8925,6 +8928,7 @@
   "workday:thomsonreuters/External_Career_Site:JREQ206716": "2026-12-18",
   "workday:thomsonreuters/External_Career_Site:JREQ206731": "2026-12-18",
   "workday:thomsonreuters/External_Career_Site:JREQ206789": "2026-12-22",
+  "workday:thomsonreuters/External_Career_Site:JREQ207096": "2026-12-27",
   "workday:uniphore/Uniphore:JR101126": "2026-12-15",
   "workday:uniphore/Uniphore:JR101213": "2026-12-15",
   "workday:uniphore/Uniphore:JR101224": "2026-12-15",
