@@ -81,7 +81,7 @@ Google:
   manual: true
 Grab:
   careers_url: https://grab.careers
-  resolved_url: https://www.grab.careers/
+  resolved_url: https://www.grab.careers/en/
   platform: unsupported
 Harness:
   careers_url: https://www.harness.io/company/careers
@@ -174,8 +174,9 @@ Uber:
   platform: unsupported
 Visa:
   careers_url: https://corporate.visa.com/en/jobs/
-  resolved_url: https://visa.wd5.myworkdayjobs.com/Visa
   platform: unsupported
+  seen:
+  - 'fetch-error: RetryError'
 Walmart Global Tech:
   careers_url: https://careers.walmart.com
   resolved_url: https://careers.walmart.com/us/en/home
@@ -257,9 +258,12 @@ Navi:
 PayPal:
   careers_url: https://careers.pypl.com
   resolved_url: https://careers.pypl.com/home/default.aspx
-  platform: unsupported
-  seen:
-  - eightfold
+  platform: workday
+  host: paypal.wd1.myworkdayjobs.com
+  tenant: paypal
+  site: jobs
+  open_jobs: 54
+  found_by: link https://careers.pypl.com/how-we-recruit/applying/default.aspx
 PhonePe:
   careers_url: https://www.phonepe.com/careers/
   platform: unsupported
@@ -351,7 +355,12 @@ Autodesk:
   platform: unsupported
 Avalara:
   careers_url: https://www.avalara.com/us/en/about/careers.html
-  platform: unsupported
+  platform: workday
+  host: avalara.wd1.myworkdayjobs.com
+  tenant: avalara
+  site: avalara_careers
+  open_jobs: 11
+  found_by: link https://careers.avalara.com/careers-home/
 Cisco:
   careers_url: https://jobs.cisco.com
   resolved_url: https://careers.cisco.com/global/en
@@ -360,7 +369,12 @@ Cisco:
   - phenom
 Cloudera:
   careers_url: https://www.cloudera.com/careers.html
-  platform: unsupported
+  platform: workday
+  host: cloudera.wd5.myworkdayjobs.com
+  tenant: cloudera
+  site: External_Career
+  open_jobs: 1
+  found_by: page
 Commvault:
   careers_url: https://www.commvault.com/careers
   platform: greenhouse
@@ -471,13 +485,17 @@ Target India:
   platform: unsupported
 Wayfair:
   careers_url: https://www.wayfair.com/careers
+  resolved_url: https://www.aboutwayfair.com/careers
   platform: unsupported
-  seen:
-  - 'fetch-error: RetryError'
 Zendesk:
   careers_url: https://www.zendesk.com/jobs/
   resolved_url: https://www.zendesk.com/company/careers/
-  platform: unsupported
+  platform: workday
+  host: zendesk.wd1.myworkdayjobs.com
+  tenant: zendesk
+  site: zendesk
+  open_jobs: 17
+  found_by: page
 Zscaler:
   careers_url: https://www.zscaler.com/careers
   platform: greenhouse
@@ -582,6 +600,8 @@ INDmoney:
 Icertis:
   careers_url: https://www.icertis.com/company/careers/
   platform: unsupported
+  seen:
+  - oracle-hcm
 InMobi:
   careers_url: https://www.inmobi.com/company/careers
   platform: greenhouse
@@ -1094,10 +1114,7 @@ Spyne:
   - keka
 WebEngage:
   careers_url: https://webengage.com/careers/
-  resolved_url: https://webengage.com/current-openings/
   platform: unsupported
-  seen:
-  - keka
 Zerodha:
   careers_url: https://zerodha.com/careers/
   resolved_url: https://careers.zerodha.com
@@ -1148,6 +1165,7 @@ Info Edge (Naukri):
   platform: unsupported
 Infra.Market:
   careers_url: https://www.infra.market/careers
+  resolved_url: https://infra.market/careers/
   platform: unsupported
 Jio Platforms:
   careers_url: https://careers.jio.com
@@ -1155,6 +1173,7 @@ Jio Platforms:
   platform: unsupported
 Jumbotail:
   careers_url: https://jumbotail.com/careers
+  resolved_url: https://jumbotail.com/careers/
   platform: unsupported
 Khatabook:
   careers_url: https://khatabook.com/careers
