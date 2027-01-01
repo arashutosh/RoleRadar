@@ -1,12 +1,12 @@
 {
- "last_run": "2026-12-31T20:12:36+00:00",
+ "last_run": "2027-01-01T11:41:22+00:00",
  "last_stats": {
-  "companies_failed": 11,
-  "companies_ok": 72,
-  "deferred": 959,
-  "new_jobs": 1090,
+  "companies_failed": 12,
+  "companies_ok": 71,
+  "deferred": 955,
+  "new_jobs": 1075,
   "scored": 0,
-  "triaged": 1079
+  "triaged": 1075
  },
  "matches": [],
  "seen": {
