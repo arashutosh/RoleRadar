@@ -1,12 +1,12 @@
 {
- "last_run": "2027-01-01T11:41:22+00:00",
+ "last_run": "2027-01-01T20:24:56+00:00",
  "last_stats": {
-  "companies_failed": 12,
-  "companies_ok": 71,
-  "deferred": 955,
-  "new_jobs": 1075,
+  "companies_failed": 9,
+  "companies_ok": 74,
+  "deferred": 963,
+  "new_jobs": 1086,
   "scored": 0,
-  "triaged": 1075
+  "triaged": 1083
  },
  "matches": [],
  "seen": {
@@ -2541,6 +2541,8 @@
   "greenhouse:binance:5089017101": "2026-12-28",
   "greenhouse:binance:5089811101": "2026-12-29",
   "greenhouse:binance:5089966101": "2026-12-30",
+  "greenhouse:binance:5090106101": "2027-01-01",
+  "greenhouse:binance:5090110101": "2027-01-01",
   "greenhouse:binance:5090264101": "2026-12-31",
   "greenhouse:canonical:1747487": "2026-12-15",
   "greenhouse:canonical:1861978": "2026-12-15",
@@ -9136,6 +9138,7 @@
   "workday:zendesk/zendesk:R35844-1": "2026-12-28",
   "workday:zendesk/zendesk:R36141": "2026-12-28",
   "workday:zendesk/zendesk:R36144": "2026-12-28",
+  "workday:zendesk/zendesk:R36150": "2027-01-01",
   "workday:zendesk/zendesk:R36152": "2026-12-28",
   "workday:zendesk/zendesk:R36172": "2026-12-30",
   "workday:zendesk/zendesk:R36242": "2026-12-30",
